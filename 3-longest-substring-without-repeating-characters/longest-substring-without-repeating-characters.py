@@ -1,12 +1,11 @@
 class Solution:
-    def lengthOfLongestSubstring(self, s: str) -> int:
-        n=len(s)
-        ans=0
-        for i in range(n):
-            st=set()
-            for j in range(i,n):
-                if s[j] in st:
-                    break
-                st.add(s[j])
-                ans=max(ans,j-i+1)
-        return ans
+    def lengthOfLongestSubstring(self,s:str)->int:
+        char_map={}
+        left=0 
+        max_len=0 
+        for right in range(len(s)):
+            if s[right] in char_map and char_map[s[right]]>=left:
+                left=char_map[s[right]]+1 
+            char_map[s[right]]=right 
+            max_len=max(max_len,right-left+1)
+        return max_len
