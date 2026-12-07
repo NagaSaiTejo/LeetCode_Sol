@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0268-missing-number) |
 | [0312-burst-balloons](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0312-burst-balloons) |
 | [0349-intersection-of-two-arrays](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0349-intersection-of-two-arrays) |
+| [0486-predict-the-winner](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0877-stone-game) |
 | [1207-unique-number-of-occurrences](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/1207-unique-number-of-occurrences) |
 | [1267-count-servers-that-communicate](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/1267-count-servers-that-communicate) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0009-palindrome-number) |
 | [0070-climbing-stairs](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0268-missing-number) |
+| [0486-predict-the-winner](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0486-predict-the-winner) |
 | [0836-rectangle-overlap](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0877-stone-game) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -72,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0070-climbing-stairs) |
 | [0312-burst-balloons](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0312-burst-balloons) |
+| [0486-predict-the-winner](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0486-predict-the-winner) |
 | [0678-valid-parenthesis-string](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0877-stone-game) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -111,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Game Theory
 |  |
 | ------- |
+| [0486-predict-the-winner](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0877-stone-game) |
 | [2029-stone-game-ix](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/2029-stone-game-ix) |
 ## Linked List
@@ -122,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0021-merge-two-sorted-lists) |
+| [0486-predict-the-winner](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0486-predict-the-winner) |
 | [3483-unique-3-digit-even-numbers](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/3483-unique-3-digit-even-numbers) |
 ## Simulation
 |  |
@@ -209,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Minimax
 |  |
 | ------- |
+| [0486-predict-the-winner](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0486-predict-the-winner) |
 | [2029-stone-game-ix](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/2029-stone-game-ix) |
 ## Counting
 |  |
@@ -223,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Zero-Sum Game
 |  |
 | ------- |
+| [0486-predict-the-winner](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0486-predict-the-winner) |
 | [2029-stone-game-ix](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/2029-stone-game-ix) |
 ## Union-Find
 |  |
