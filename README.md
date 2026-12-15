@@ -307,4 +307,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3310-remove-methods-from-project](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/3310-remove-methods-from-project) |
+## Database
+|  |
+| ------- |
+| [0181-employees-earning-more-than-their-managers](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0181-employees-earning-more-than-their-managers) |
 <!---LeetCode Topics End-->
