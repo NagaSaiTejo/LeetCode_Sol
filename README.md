@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0053-maximum-subarray) |
+| [0063-unique-paths-ii](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0063-unique-paths-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0136-single-number](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0268-missing-number) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0053-maximum-subarray) |
+| [0063-unique-paths-ii](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0070-climbing-stairs) |
 | [0312-burst-balloons](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0312-burst-balloons) |
 | [0486-predict-the-winner](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0486-predict-the-winner) |
@@ -247,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/0063-unique-paths-ii) |
 | [1267-count-servers-that-communicate](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/1992-find-all-groups-of-farmland) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/NagaSaiTejo/LeetCode_Sol/tree/master/3568-minimum-moves-to-clean-the-classroom) |
